@@ -1,0 +1,100 @@
+canonical_identifier: bkk:krp/KR3eq088/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eq088/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 醫暇卮言
+  identifiers:
+    krp: KR3eq088
+  tags:
+    kr-categories: KR3eq
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eq088.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3eq088_000-jc.yaml, hash: 'sha256:f04885c3ebc27d82c38e3007e12f69c46de2555cf4d752e6fa4b6ca4c0b62f23'}
+  - {seq: 1, filename: KR3eq088_001-jc.yaml, hash: 'sha256:35236eec8bee026f067c5209efd9d157671d220a3e57f99c721d5be8e62bafa0'}
+  - {seq: 3, filename: KR3eq088_003-jc.yaml, hash: 'sha256:26e625ed8160a38864a61872bed0d444aa07fedbeba4f871fbc21b73be3399ff'}
+  - {seq: 0, filename: KR3eq088_000-jc.yaml, hash: 'sha256:882a17caa984096fe8a0a0739a867483f9d664157393b780764b031950cca9c2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eq088_000-jc.markers.yaml, hash: 'sha256:94e0915409227aa31ea949fda59cdd00e2139c40eb51e580b1c41e7c47feaa7e'}
+  - {seq: 1, role: markers, filename: assets/KR3eq088_001-jc.markers.yaml, hash: 'sha256:a8e1c458a79df3110694bccca9c7993c78a6952c908779bf293cdc45708cd436'}
+  - {seq: 3, role: markers, filename: assets/KR3eq088_003-jc.markers.yaml, hash: 'sha256:b1137df7d7e700014b1b451393dc82366ba4533df47ae3b9c9558d816feae51e'}
+  - {seq: 0, role: markers, filename: assets/KR3eq088_000-jc.markers.yaml, hash: 'sha256:94e0915409227aa31ea949fda59cdd00e2139c40eb51e580b1c41e7c47feaa7e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eq088_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 403
+  label: 吳序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq088_jc_000-d3.h1s1
+    span:
+    - front
+    - 403
+    - 929
+  label: 尤序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq088_jc_000-d4.h1s1
+    span:
+    - front
+    - 929
+    - 1447
+  label: 薛序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eq088_jc_001-d5.h1s1
+    span:
+    - body
+    - 0
+    - 13819
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eq088_jc_003-d6.h1s1
+    span:
+    - body
+    - 0
+    - 10134
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq088_jc_000-d7.h1s1
+    span:
+    - body
+    - 0
+    - 3841
+  label: 納音釋義
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq088_jc_000-d8.h1s1
+    span:
+    - body
+    - 3841
+    - 4338
+  label: 靜觀居士雲遊疏
+  type: section
+  level: 1
+hash: sha256:cd751f441b68160f3d91f87ace3f8c76284f1ccec89c53759e2f5e641eef0af1
