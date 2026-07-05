@@ -17,14 +17,14 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eq088_000.yaml, hash: 'sha256:2b836da53eed46d19cbf85292041d066e1469ddb512b99254b723489498d454b'}
-  - {seq: 1, filename: KR3eq088_001.yaml, hash: 'sha256:f8d6092aba0db6ded3aec8b2a7323e3e9f3c647dba71a342b878d4a4c7a7c146'}
-  - {seq: 3, filename: KR3eq088_003.yaml, hash: 'sha256:952f689edd4c83f8f1fe3c1d019b658d2e519f726b454f23326a8d7e36fdd3de'}
-  - {seq: 0, filename: KR3eq088_000.yaml, hash: 'sha256:2b836da53eed46d19cbf85292041d066e1469ddb512b99254b723489498d454b'}
+  - {seq: 0, filename: KR3eq088_000.yaml, hash: 'sha256:882a17caa984096fe8a0a0739a867483f9d664157393b780764b031950cca9c2'}
+  - {seq: 1, filename: KR3eq088_001.yaml, hash: 'sha256:35236eec8bee026f067c5209efd9d157671d220a3e57f99c721d5be8e62bafa0'}
+  - {seq: 3, filename: KR3eq088_003.yaml, hash: 'sha256:26e625ed8160a38864a61872bed0d444aa07fedbeba4f871fbc21b73be3399ff'}
+  - {seq: 0, filename: KR3eq088_000.yaml, hash: 'sha256:882a17caa984096fe8a0a0739a867483f9d664157393b780764b031950cca9c2'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eq088_000.markers.yaml, hash: 'sha256:5130b025ada094ff3dc04c7b8f210c0d83de4ae63a817e7a0c234e22710bd1a2'}
-  - {seq: 1, role: markers, filename: assets/KR3eq088_001.markers.yaml, hash: 'sha256:bff887b985dcb8e0d97e00c725067aecefc5ddae2b61ee1f2c582b78f08e98ee'}
-  - {seq: 3, role: markers, filename: assets/KR3eq088_003.markers.yaml, hash: 'sha256:2050726071e6344f3273af23d95b8b4a5e6a501477f8d24b08c54a957c16ad2b'}
+  - {seq: 0, role: markers, filename: assets/KR3eq088_000.markers.yaml, hash: 'sha256:f40c5895e2b526dce96866d1fd7ee8d943c52dfaf7d99a799ddcdc8a5607a5e1'}
+  - {seq: 1, role: markers, filename: assets/KR3eq088_001.markers.yaml, hash: 'sha256:45b8d61463fb226c7924a10c1c99135ff302f32f70704b6931af42c8aafa51cb'}
+  - {seq: 3, role: markers, filename: assets/KR3eq088_003.markers.yaml, hash: 'sha256:cd11c79029a96c05f9a9eb39bd4bd2b5b4ad2ff4790bacce1b0aaf4ad369350a'}
 table_of_contents:
 - ref:
     seq: 0
@@ -96,7 +96,4 @@ table_of_contents:
   label: 靜觀居士雲遊疏
   type: section
   level: 1
-hash: sha256:af5c160bf9db63d5f3d521cc754b65149578e6859e6ddaceab7c857284ec5ca2
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:ec62a54c1de3fbb1b370cc1e5a36bf857efbc748bc61fd410bc6cee4b88c06ad
