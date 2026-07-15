@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eq088/v1
 canonical_location: https://kanripo.org/bkk/KR3eq088/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 醫暇卮言
   identifiers:
@@ -17,14 +17,14 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eq088_000.yaml, hash: 'sha256:882a17caa984096fe8a0a0739a867483f9d664157393b780764b031950cca9c2'}
-  - {seq: 1, filename: KR3eq088_001.yaml, hash: 'sha256:35236eec8bee026f067c5209efd9d157671d220a3e57f99c721d5be8e62bafa0'}
-  - {seq: 3, filename: KR3eq088_003.yaml, hash: 'sha256:26e625ed8160a38864a61872bed0d444aa07fedbeba4f871fbc21b73be3399ff'}
-  - {seq: 0, filename: KR3eq088_000.yaml, hash: 'sha256:882a17caa984096fe8a0a0739a867483f9d664157393b780764b031950cca9c2'}
+  - {seq: 0, filename: KR3eq088_000.yaml, hash: 'sha256:fff7d5b382446afd8e490c11717cfbe3b36784855bbead0a86a69c53b59b2865'}
+  - {seq: 1, filename: KR3eq088_001.yaml, hash: 'sha256:86e7947a5b5af5e489bf90372cb56c84e2e02ed1196a2de6e1575b8bda49838b'}
+  - {seq: 3, filename: KR3eq088_003.yaml, hash: 'sha256:07c2dfca2ec2e4961e85171780e01e7e4b7d37c9f12ed5a0daa41f7c80c296e3'}
+  - {seq: 0, filename: KR3eq088_000.yaml, hash: 'sha256:fff7d5b382446afd8e490c11717cfbe3b36784855bbead0a86a69c53b59b2865'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eq088_000.markers.yaml, hash: 'sha256:f40c5895e2b526dce96866d1fd7ee8d943c52dfaf7d99a799ddcdc8a5607a5e1'}
-  - {seq: 1, role: markers, filename: assets/KR3eq088_001.markers.yaml, hash: 'sha256:45b8d61463fb226c7924a10c1c99135ff302f32f70704b6931af42c8aafa51cb'}
-  - {seq: 3, role: markers, filename: assets/KR3eq088_003.markers.yaml, hash: 'sha256:cd11c79029a96c05f9a9eb39bd4bd2b5b4ad2ff4790bacce1b0aaf4ad369350a'}
+  - {seq: 0, role: markers, filename: assets/KR3eq088_000.markers.yaml, hash: 'sha256:ecf7a1562a886a6d43d395f4c3d185b437b7218ee91dc2d957abc2751574b45d'}
+  - {seq: 1, role: markers, filename: assets/KR3eq088_001.markers.yaml, hash: 'sha256:9845367d778b3fef09ab371e3eb98fdd1069ecebfadd1ce413b70dcf4b6d67eb'}
+  - {seq: 3, role: markers, filename: assets/KR3eq088_003.markers.yaml, hash: 'sha256:4f2364d3efb731afcc1af8366a169d55a1a878453808e0e70c6384c0faa76727'}
 table_of_contents:
 - ref:
     seq: 0
@@ -96,4 +96,7 @@ table_of_contents:
   label: 靜觀居士雲遊疏
   type: section
   level: 1
-hash: sha256:ec62a54c1de3fbb1b370cc1e5a36bf857efbc748bc61fd410bc6cee4b88c06ad
+hash: sha256:2d84cc817bd0b85f413d140c822a5b55c7fb7e802eac47f6412954a2d1b941f2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
