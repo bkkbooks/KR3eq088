@@ -23,9 +23,8 @@ assets:
   - {seq: 0, filename: KR3eq088_000-jc.yaml, hash: 'sha256:882a17caa984096fe8a0a0739a867483f9d664157393b780764b031950cca9c2'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3eq088_000-jc.markers.yaml, hash: 'sha256:94e0915409227aa31ea949fda59cdd00e2139c40eb51e580b1c41e7c47feaa7e'}
-  - {seq: 1, role: markers, filename: assets/KR3eq088_001-jc.markers.yaml, hash: 'sha256:a8e1c458a79df3110694bccca9c7993c78a6952c908779bf293cdc45708cd436'}
-  - {seq: 3, role: markers, filename: assets/KR3eq088_003-jc.markers.yaml, hash: 'sha256:b1137df7d7e700014b1b451393dc82366ba4533df47ae3b9c9558d816feae51e'}
-  - {seq: 0, role: markers, filename: assets/KR3eq088_000-jc.markers.yaml, hash: 'sha256:94e0915409227aa31ea949fda59cdd00e2139c40eb51e580b1c41e7c47feaa7e'}
+  - {seq: 1, role: markers, filename: assets/KR3eq088_001-jc.markers.yaml, hash: 'sha256:e432b721483ed9ecd726670c292470730ffbdf81268db5471c31b5e29ca0de6f'}
+  - {seq: 3, role: markers, filename: assets/KR3eq088_003-jc.markers.yaml, hash: 'sha256:dc6f532b8becee17b552f545d27f8d3242c1b4ac70235eb4c86efed45acb6282'}
 table_of_contents:
 - ref:
     seq: 0
@@ -97,4 +96,4 @@ table_of_contents:
   label: 靜觀居士雲遊疏
   type: section
   level: 1
-hash: sha256:cd751f441b68160f3d91f87ace3f8c76284f1ccec89c53759e2f5e641eef0af1
+hash: sha256:7cebe5238c43460b19e6833da40399a1ecb0edbe48e6862b0858f8f40eb2935c

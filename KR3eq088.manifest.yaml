@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR3eq088_000.yaml, hash: 'sha256:fff7d5b382446afd8e490c11717cfbe3b36784855bbead0a86a69c53b59b2865'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3eq088_000.markers.yaml, hash: 'sha256:ecf7a1562a886a6d43d395f4c3d185b437b7218ee91dc2d957abc2751574b45d'}
-  - {seq: 1, role: markers, filename: assets/KR3eq088_001.markers.yaml, hash: 'sha256:9845367d778b3fef09ab371e3eb98fdd1069ecebfadd1ce413b70dcf4b6d67eb'}
-  - {seq: 3, role: markers, filename: assets/KR3eq088_003.markers.yaml, hash: 'sha256:4f2364d3efb731afcc1af8366a169d55a1a878453808e0e70c6384c0faa76727'}
+  - {seq: 1, role: markers, filename: assets/KR3eq088_001.markers.yaml, hash: 'sha256:afdbb5e9ce5ec51e16cada3056e6ba7be049c8be183278f3ca5f922a5bae9809'}
+  - {seq: 3, role: markers, filename: assets/KR3eq088_003.markers.yaml, hash: 'sha256:7630bf17bf37f78b25d6190f790c0878ee3b5b4c13dc67206032c69493dee018'}
 table_of_contents:
 - ref:
     seq: 0
@@ -96,7 +96,7 @@ table_of_contents:
   label: 靜觀居士雲遊疏
   type: section
   level: 1
-hash: sha256:2d84cc817bd0b85f413d140c822a5b55c7fb7e802eac47f6412954a2d1b941f2
+hash: sha256:b843498054f3d862ddd27f0a8a05ba966441cb8fc9fb18354412c91af3e959a1
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
